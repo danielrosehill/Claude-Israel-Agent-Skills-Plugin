@@ -33,7 +33,6 @@ Other health funds (Klalit / Meuchedet / Leumit) are not yet covered.
 - `kol-zchut-lookup` — Israeli rights and entitlements (consumer, employment, tenant, social).
 - `jerusalem-municipality-report` — file a "106" public-contact report with עיריית ירושלים.
 - `jerusalem-council-meetings` — browse / download Jerusalem council committee protocols.
-- `israel-post-appointment` — check, book, or cancel a דואר ישראל branch appointment.
 
 ## Finance
 

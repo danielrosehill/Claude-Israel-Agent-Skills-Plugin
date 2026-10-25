@@ -9,7 +9,6 @@ A Claude Code plugin that collects agent skills for Israel and Hebrew-specific w
 
 | Skill | What it does |
 |---|---|
-| **`israel-post-appointment`** | Check the next available appointment, book an appointment, or cancel an appointment at an Israel Post branch (דואר ישראל, doar) — e.g. for package pickup (מסירת דואר ללקוח), general counter service (אשנב כל), foreign currency (מטבע חוץ), or vehicle ownership transfer (העברת בעלות רכב) |
 | **`jerusalem-municipality-report`** | File a "106" public-contact report with the Jerusalem Municipality (עיריית ירושלים, pniya la-106) |
 | **`kol-zchut-lookup`** | Use when the user asks a question about Israeli citizen / consumer / employment / tenant / social rights or entitlements — anything of the form "what are my rights when...", "what does Israeli employment law say about...", "am I entitled to...", "what's the law on [notice period / severance / rent increases / health basket / disability benefits / maternity leave / unemployment / reserves duty / etc.]" |
 
@@ -72,3 +71,5 @@ claude plugins install israel-agent-skills@danielrosehill
 ## License
 
 MIT
+
+> `israel-post-appointment` moved to the [israel-post](https://github.com/danielrosehill/Israel-Post-Plugin) plugin on 2026-10-25.
