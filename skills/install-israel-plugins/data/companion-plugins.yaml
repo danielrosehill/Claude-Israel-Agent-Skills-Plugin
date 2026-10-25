@@ -1,0 +1,59 @@
+# Israel- and Hebrew-specific plugins published in the danielrosehill marketplace.
+# Source of truth for the `install-israel-plugins` skill.
+# `name` must match the plugin's `name` in the marketplace's .claude-plugin/marketplace.json
+# (verified 2026-10-25). Keep blurbs to one line.
+
+marketplace:
+  source: danielrosehill/Claude-Code-Plugins
+  name: danielrosehill
+
+plugins:
+  # ---- Government & Post ----
+  - name: israel-post
+    displayName: Israel Post
+    category: Government & Post
+    blurb: Book, check and cancel Israel Post (דואר ישראל) branch appointments; track parcels, pickup branch, customs and days left.
+  - name: netek-disconnect
+    displayName: Netek Disconnect
+    category: Government & Post
+    blurb: Cancel Israeli service subscriptions (ניתוק) via netek.co.il - mobile, internet, TV, water, newspapers, credit cards.
+
+  # ---- Shopping ----
+  - name: israel-shopping
+    displayName: Israel Shopping
+    category: Shopping
+    blurb: Israeli tech retailers, Zap price comparison, Hebrew term resolution, ILS conversion and AliExpress IL-context search.
+  - name: aliexpress-israel-skills
+    displayName: AliExpress Israel Skills
+    category: Shopping
+    blurb: AliExpress for Israel-based buyers - Choice-first search in ILS, free-shipping filter, landed cost and the VAT threshold.
+  - name: ikea-israel
+    displayName: IKEA Israel
+    category: Shopping
+    blurb: Per-branch stock counts, aisle/bin and ILS prices across IKEA Israel's five branches.
+  - name: israel-opening-hours
+    displayName: Israel Opening Hours
+    category: Shopping
+    blurb: Opening hours for Israeli businesses, including hours stated relative to Shabbat and yom tov, resolved via Hebcal.
+
+  # ---- Finance ----
+  - name: greeninvoice-ops
+    displayName: Green Invoice Ops
+    category: Finance
+    blurb: Invoices, clients, expenses and monthly summaries through the Green Invoice (Morning) MCP server.
+
+  # ---- Health ----
+  - name: maccabi-online-skills
+    displayName: Maccabi Online Skills
+    category: Health
+    blurb: Maccabi Online member portal - medicines, appointments, doctor messages, results, hitchaivut and refunds.
+
+  # ---- Hebrew & RTL ----
+  - name: hebrew-correspondence
+    displayName: Hebrew Correspondence
+    category: Hebrew & RTL
+    blurb: Send RTL email that renders correctly, typeset formal Hebrew letters to PDF, and turn .eml threads into readable PDFs.
+  - name: rtl-email
+    displayName: RTL Email
+    category: Hebrew & RTL
+    blurb: Send email in Hebrew, Arabic, Farsi or Urdu that actually renders right-to-left in every client.

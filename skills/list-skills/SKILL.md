@@ -52,6 +52,7 @@ Other health funds (Klalit / Meuchedet / Leumit) are not yet covered.
 - `add-skill-to-plugin` — add a new skill to this plugin from rough notes.
 - `update-plugin-readme` — refresh this plugin's README skill section to match `skills/*/SKILL.md`.
 - `discover-israel-skills` — browse / install **third-party** Israel-focused Claude Code skills authored by others.
+- `install-israel-plugins` — install the author's own Israel/Hebrew plugins (Israel Post, AliExpress Israel, IKEA Israel, Maccabi Online, Hebrew correspondence, ...) from the marketplace, grouped by category.
 - `install-companion-plugins` — install other Claude Code plugins that complement this one.
 - `environment-check` — diagnose missing dependencies (Python module, Playwright browser, CLI tool) reported by another skill.
 
