@@ -8,7 +8,7 @@ description: Install Israel plugins (Israel Post, AliExpress Israel, IKEA Israel
 
 Installs the Israel- and Hebrew-specific plugins that ship as separate plugins in the `danielrosehill` marketplace (Israel Post, AliExpress Israel, IKEA Israel, Maccabi Online, Hebrew correspondence and others). The list lives in `data/companion-plugins.yaml` and is the authoritative source; do not enumerate plugins in the README, send users here instead.
 
-For third-party skills by other authors use `discover-israel-skills`. For the short general shortlist use `install-companion-plugins`.
+For third-party skills by other authors use `discover-israel-skills`.
 
 ## Procedure
 
