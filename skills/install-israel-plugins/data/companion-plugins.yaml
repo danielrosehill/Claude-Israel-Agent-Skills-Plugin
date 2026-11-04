@@ -49,11 +49,7 @@ plugins:
     blurb: Maccabi Online member portal - medicines, appointments, doctor messages, results, hitchaivut and refunds.
 
   # ---- Hebrew & RTL ----
-  - name: hebrew-correspondence
-    displayName: Hebrew Correspondence
+  - name: rtl-skills
+    displayName: RTL Skills
     category: Hebrew & RTL
-    blurb: Send RTL email that renders correctly, typeset formal Hebrew letters to PDF, and turn .eml threads into readable PDFs.
-  - name: rtl-email
-    displayName: RTL Email
-    category: Hebrew & RTL
-    blurb: Send email in Hebrew, Arabic, Farsi or Urdu that actually renders right-to-left in every client.
+    blurb: Hebrew and other RTL email, Typst PDFs, formal letters, HTML newsletters, Google Workspace and generated files that render right-to-left.
