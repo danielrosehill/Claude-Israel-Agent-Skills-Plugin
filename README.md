@@ -46,7 +46,7 @@ A Claude Code plugin that collects agent skills for Israel and Hebrew-specific w
 |---|---|
 | **`list-skills`** | Categorised map of every skill in this plugin, grouped by area (Healthcare & Medication, Emergency, Travel, Government, Finance, Media, Connectivity, Meta) — read this first to find the right entry point without scanning every SKILL.md |
 | **`add-skill-to-plugin`** | Add a new skill to the Israel-Agent-Skills-Plugin repo based on rough / raw notes he pastes into the chat |
-| **`discover-israel-skills`** | Browse, discover, or install third-party Claude Code agent skills focused on Israel (tax/accounting, government services, healthcare pharmacies, rail, cinema, post tracking, legal research, security compliance, communication, etc.) — skills authored by people other than Daniel, indexed here for easy installation alongside this plugin |
+| **`discover-israel-skills`** | Browse, discover, or install third-party Claude Code agent skills focused on Israel (tax/accounting, government services, healthcare pharmacies, rail, cinema, post tracking, legal research, security compliance, communication, etc.) — skills authored by people other than this plugin's author, indexed here for easy installation alongside this plugin |
 | **`install-israel-plugins`** | Install the Israel- and Hebrew-specific plugins published in the `danielrosehill` marketplace (Israel Post, AliExpress Israel, IKEA Israel, Maccabi Online, Hebrew correspondence and more) — pick from a categorised list, confirm, install |
 | **`update-plugin-readme`** | Refresh the README of this plugin (or any Claude Code skills plugin) so that its "Skills" section reflects the current set of skills under `skills/*/SKILL.md` |
 

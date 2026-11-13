@@ -1,15 +1,19 @@
 ---
 name: add-skill-to-plugin
-description: Use when Daniel wants to add a new skill to the Israel-Agent-Skills-Plugin repo based on rough / raw notes he pastes into the chat. Takes unstructured bullet points, URLs, field notes, Hebrew snippets and example pages, and turns them into a well-formed `skills/<skill-name>/SKILL.md` file that matches the conventions of existing skills in this repo (YAML frontmatter with `name` + rich `description` including trigger phrases, then a structured markdown body). Commits and pushes, then syncs the plugin catalogue so the skill is discoverable at once. Trigger phrases: "add a skill to this plugin", "new skill for israel-agent-skills", "turn these notes into a skill", "scaffold a skill from my raw notes", "save this as a skill in the repo".
+description: Use when the user wants to add a new skill to the Israel-Agent-Skills-Plugin repo based on rough / raw notes they paste into the chat. Takes unstructured bullet points, URLs, field notes, Hebrew snippets and example pages, and turns them into a well-formed `skills/<skill-name>/SKILL.md` file that matches the conventions of existing skills in this repo (YAML frontmatter with `name` + rich `description` including trigger phrases, then a structured markdown body). Commits and pushes, then makes the skill discoverable the way the user's settings describe. Trigger phrases: "add a skill to this plugin", "new skill for israel-agent-skills", "turn these notes into a skill", "scaffold a skill from my raw notes", "save this as a skill in the repo".
 ---
 
 # Add a Skill to Israel-Agent-Skills-Plugin
 
-Meta-skill that converts Daniel's rough notes into a properly structured skill file inside this repo and makes it discoverable through the plugin catalogue.
+## 1. Load your settings
+
+Read `add-skill-to-plugin.md` from `$CLAUDE_USER_DATA/israel-agent-skills/`, else `~/.claude-user-data/israel-agent-skills/`, if it exists; its notes win over the defaults below.
+
+Meta-skill that converts the user's rough notes into a properly structured skill file inside this repo and makes it discoverable.
 
 ## When to invoke
 
-Daniel pastes free-form notes describing something he wants Claude to be able to do in the context of Israel / Hebrew / regional workflows — e.g. "check if a medicine is on Maccabi", "file a 106 report with Jerusalem municipality", "look up bus times on Egged". The notes will typically include:
+The user pastes free-form notes describing something they want Claude to be able to do in the context of Israel / Hebrew / regional workflows — e.g. "check if a medicine is on Maccabi", "file a 106 report with Jerusalem municipality", "look up bus times on Egged". The notes will typically include:
 
 - A rough task description
 - One or more URLs (landing page + example detail pages)
@@ -21,7 +25,7 @@ Do not wait for a clean spec — these notes are the input.
 
 ## Repo conventions (match these)
 
-Plugin root: `/home/daniel/repos/github/ai-agents-and-prompts/ai-claude-plugins/Claude-Israel-Agent-Skills-Plugin/`
+Plugin root: the root of this plugin's repository (the directory holding `.claude-plugin/plugin.json`).
 
 Layout:
 
@@ -53,7 +57,7 @@ skills/
 ## Procedure
 
 1. **Read the notes.** Identify: skill name candidate, primary URL(s), what signals the user cares about in the output, any gotchas.
-2. **Confirm the directory name** with Daniel only if it's genuinely ambiguous. Otherwise pick a sensible kebab-case name and proceed (auto mode).
+2. **Confirm the directory name** with the user only if it's genuinely ambiguous. Otherwise pick a sensible kebab-case name and proceed (auto mode).
 3. **Read one existing skill** (`skills/jerusalem-municipality-report/SKILL.md` or `skills/maccabi-medicine-lookup/SKILL.md`) to mirror structure and tone.
 4. **Write** `skills/<new-skill>/SKILL.md` with:
    - Frontmatter `name` + dense `description` with trigger phrases.
@@ -65,13 +69,13 @@ skills/
    git commit -m "Add <new-skill> skill\n\n<one-line summary>"
    git push
    ```
-   Per Daniel's global git rules: always commit all pending changes and push immediately. Do not create feature branches — this repo uses `master` directly.
-6. **Make it discoverable.** Plugins aren't installed on Daniel's machines; skills are read from the plugin catalogue (`~/CLAUDE.md` § Skills). Run `mcp__gateway__catalogue__sync` with `plugin: israel-agent-skills`, then `mcp__gateway__catalogue__read` on `skill:israel-agent-skills/<new-skill>` and check that it resolves.
-7. **Report back** with: the new skill path, the commit hash, whether the catalogue read succeeded, and any gaps in the notes that the SKILL.md flagged as unknown.
+   Commit and push straight to the repo's default branch unless the user's settings say otherwise.
+6. **Make it discoverable.** Follow the user's settings note for how new skills are indexed or installed; if there is none, reinstall or reload the plugin. Then check the new skill resolves.
+7. **Report back** with: the new skill path, the commit hash, whether the discoverability check succeeded, and any gaps in the notes that the SKILL.md flagged as unknown.
 
 ## Optional follow-ups (ask before doing)
 
-- Bump the plugin version in `.claude-plugin/plugin.json` if Daniel says this is a release-worthy addition.
+- Bump the plugin version in `.claude-plugin/plugin.json` if the user says this is a release-worthy addition.
 - Add the new skill to README.md if the README maintains a skill index (check before editing).
 
 ## Responsible skill development (apply when authoring the SKILL.md)

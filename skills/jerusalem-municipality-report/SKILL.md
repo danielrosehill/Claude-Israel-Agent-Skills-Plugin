@@ -91,8 +91,8 @@ Procedure:
    ```json
    {
      "fields": [
-       {"name": "First name",     "type": "textbox",  "ref": "<ref>", "value": "Daniel"},
-       {"name": "Last name",      "type": "textbox",  "ref": "<ref>", "value": "Rosehill"},
+       {"name": "First name",     "type": "textbox",  "ref": "<ref>", "value": "Alex"},
+       {"name": "Last name",      "type": "textbox",  "ref": "<ref>", "value": "Sample"},
        {"name": "ID type",        "type": "combobox", "ref": "<ref>", "value": "תעודת זהות"},
        {"name": "ID number",      "type": "textbox",  "ref": "<ref>", "value": "<id>"},
        {"name": "Phone",          "type": "textbox",  "ref": "<ref>", "value": "<phone>"},

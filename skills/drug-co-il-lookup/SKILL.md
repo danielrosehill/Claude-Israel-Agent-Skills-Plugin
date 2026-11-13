@@ -32,7 +32,7 @@ Returns a `Drug` JSON object with the fields listed above plus `raw_text` (clean
 
 ## Notes when answering the user
 
-- The site is for **patients and the general public**, not just professionals — answer in plain language. Daniel's plugin context says these skills target non-medical users.
+- The site is for **patients and the general public**, not just professionals — answer in plain language. This plugin's skills target non-medical users.
 - `in_health_basket` (סל הבריאות) is the Israeli-context-critical field — whether the drug is subsidized under the national health basket. Surface it.
 - `dispensing` (תנאי ניפוק) tells you prescription vs OTC.
 - The `approved_indication` field is the official English indication text — quote it verbatim rather than paraphrasing medical claims.
