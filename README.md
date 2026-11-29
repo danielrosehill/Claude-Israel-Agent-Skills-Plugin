@@ -11,6 +11,7 @@ A Claude Code plugin that collects agent skills for Israel and Hebrew-specific w
 |---|---|
 | **`jerusalem-municipality-report`** | File a "106" public-contact report with the Jerusalem Municipality (עיריית ירושלים, pniya la-106) |
 | **`kol-zchut-lookup`** | Use when the user asks a question about Israeli citizen / consumer / employment / tenant / social rights or entitlements — anything of the form "what are my rights when...", "what does Israeli employment law say about...", "am I entitled to...", "what's the law on [notice period / severance / rent increases / health basket / disability benefits / maternity leave / unemployment / reserves duty / etc.]" |
+| **`do-not-call-registry`** | Register an Israeli mobile or landline number on the national Do Not Call registry ("אל תתקשר אלי", dnc.fta.gov.il) to stop telemarketing calls, or remove or check a registration. Walks through the gov.il form; the user enters the SMS code |
 
 ### Healthcare
 

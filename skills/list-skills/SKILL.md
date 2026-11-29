@@ -31,6 +31,7 @@ Other health funds (Klalit / Meuchedet / Leumit) are not yet covered.
 ## Government Services
 
 - `kol-zchut-lookup` — Israeli rights and entitlements (consumer, employment, tenant, social).
+- `do-not-call-registry` — register a number on the national Do Not Call registry (אל תתקשר אלי) to stop telemarketing calls; remove or check a registration.
 - `jerusalem-municipality-report` — file a "106" public-contact report with עיריית ירושלים.
 - `jerusalem-council-meetings` — browse / download Jerusalem council committee protocols.
 
