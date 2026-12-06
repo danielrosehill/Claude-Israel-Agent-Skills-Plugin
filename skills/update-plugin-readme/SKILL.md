@@ -29,19 +29,21 @@ The helper script uses folder-name inference. Preferred explicit `category` valu
 | Category | Scope |
 |---|---|
 | `Government & Civic` | Postal service, municipal reports, vehicle licensing, national services |
+| `Consumer & Utilities` | Subscriptions, cancellations (Netek), consumer services |
 | `Healthcare` | HMOs, medicines, medical appointments |
 | `Emergency Preparedness` | Shelters, Home Front Command guidelines, alerts |
 | `Localization` | Hebrew language, fonts, translation |
 | `Media & Information` | News feeds, media lookups |
 | `Meta / Tooling` | Skills that manage the plugin itself |
 
-Category ordering in the README is fixed (Government & Civic → Healthcare → Emergency Preparedness → Localization → Media & Information → Meta / Tooling → Other).
+Category ordering in the README is fixed (Government & Civic → Consumer & Utilities → Healthcare → Emergency Preparedness → Finance → Localization → Media & Information → Meta / Tooling → Other).
 
 ## Fallback category inference rules
 
 If a SKILL.md lacks a `category` field, the script infers from folder name:
 
 - `*-municipality-*`, `israel-post-*`, `*-government-*` → Government & Civic
+- `netek-*` → Consumer & Utilities
 - `maccabi-*`, `clalit-*`, `meuhedet-*`, `leumit-*`, `*-medicine-*`, `*-medical-*` → Healthcare
 - `*-shelter-*`, `miklat*`, `home-front-*`, `pikud-*`, `*-alert-*` → Emergency Preparedness
 - `hebrew-*`, `*-translation`, `*-fonts-*` → Localization

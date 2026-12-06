@@ -1,18 +1,22 @@
 {
   "name": "israel-agent-skills",
-  "version": "1.1.2",
-  "description": "Claude Code agent skills for Israel and Hebrew-specific workflows: Hebrew translation, Hebrew typography, emergency readiness utilities, and regional lookups.",
+  "version": "1.2.0",
+  "description": "Israel utilities for Claude Code: Hebrew and Israel-specific lookups, civic and consumer workflows (including cancelling Israeli subscriptions via netek.co.il), healthcare, travel and emergency-readiness skills.",
   "author": {
     "name": "Daniel Rosehill",
     "url": "https://github.com/danielrosehill"
   },
-  "repository": "https://github.com/danielrosehill/Israel-Agent-Skills-Plugin",
+  "repository": "https://github.com/danielrosehill/Claude-Israel-Agent-Skills-Plugin",
   "license": "MIT",
   "keywords": [
     "israel",
     "hebrew",
     "regional",
     "sitrep",
-    "typography"
+    "typography",
+    "netek",
+    "cancellation",
+    "utilities",
+    "consumer-rights"
   ]
 }

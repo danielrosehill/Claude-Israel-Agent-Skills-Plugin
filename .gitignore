@@ -1,3 +1,12 @@
 
 __pycache__/
 *.pyc
+
+# netek: personal data never belongs in this repo — it lives in
+# ~/.claude-plugins/netek/. These patterns are a backstop, not the mechanism.
+profiles/
+*.profile.json
+profile.json
+requests/
+*.guid
+.venv/

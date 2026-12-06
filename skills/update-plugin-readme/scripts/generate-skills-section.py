@@ -11,11 +11,12 @@ caller decides how to splice it in.
 import re, pathlib, sys
 
 CATEGORY_ORDER = [
-    "Government & Civic", "Healthcare", "Emergency Preparedness",
+    "Government & Civic", "Consumer & Utilities", "Healthcare", "Emergency Preparedness",
     "Finance", "Localization", "Media & Information", "Meta / Tooling", "Other",
 ]
 INFER_RULES = [
     (r"(^|/)(israel-post|.*-municipality-|.*-government-)", "Government & Civic"),
+    (r"(^|/)(netek-)", "Consumer & Utilities"),
     (r"(^|/)(maccabi-|clalit-|meuhedet-|leumit-|.*-medicine-|.*-medical-)", "Healthcare"),
     (r"(^|/)(.*-shelter|miklat|home-front|pikud-|.*-alert)", "Emergency Preparedness"),
     (r"(^|/)(.*-salary-|salary-|.*-currency|-fx-|-tax-|.*-shekel)", "Finance"),

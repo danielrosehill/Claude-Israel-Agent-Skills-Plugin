@@ -1,6 +1,6 @@
 ---
 name: list-skills
-description: Categorized map of every skill in the israel-agent-skills plugin, grouped by area (Healthcare & Medication, Emergency Preparedness, Travel & Transit, Government Services, Finance, Media, Connectivity, Meta/Tooling). Use when the user asks "what skills are in this plugin", "is there a skill for X in Israel", "which medication / shelter / municipality skill should I use", or when you (Claude) need a quick categorical map without reading every individual SKILL.md. Also lists which skills are orchestrators (chain other skills) vs. direct lookups, so you pick the right entry point.
+description: Categorized map of every skill in the israel-agent-skills plugin, grouped by area (Healthcare & Medication, Emergency Preparedness, Travel & Transit, Government Services, Consumer & Utilities, Finance, Media, Connectivity, Meta/Tooling). Use when the user asks "what skills are in this plugin", "is there a skill for X in Israel", "which medication / shelter / municipality skill should I use", or when you (Claude) need a quick categorical map without reading every individual SKILL.md. Also lists which skills are orchestrators (chain other skills) vs. direct lookups, so you pick the right entry point.
 ---
 
 # Israel-Agent-Skills — skill map
@@ -34,6 +34,14 @@ Other health funds (Klalit / Meuchedet / Leumit) are not yet covered.
 - `do-not-call-registry` — register a number on the national Do Not Call registry (אל תתקשר אלי) to stop telemarketing calls; remove or check a registration.
 - `jerusalem-municipality-report` — file a "106" public-contact report with עיריית ירושלים.
 - `jerusalem-council-meetings` — browse / download Jerusalem council committee protocols.
+
+## Consumer & Utilities
+
+- **`netek-disconnect`** — entry point. Cancel an Israeli subscription (mobile, internet, landline, TV, water bar, newspaper, credit card) via netek.co.il; also `/netek`.
+- `netek-profile` — create/update the stored identity details the form needs (supports 1Password).
+- `netek-providers` — which providers/services Netek covers; Hebrew city/street → codes.
+- `netek-status` — check a submitted request by guid; explains the activation email.
+- `netek-browser-fallback` — fill the form in Chrome when the unofficial API breaks.
 
 ## Finance
 

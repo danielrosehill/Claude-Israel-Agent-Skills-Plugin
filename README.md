@@ -1,6 +1,6 @@
 # Israel-Agent-Skills
 
-A Claude Code plugin that collects agent skills for Israel and Hebrew-specific workflows.
+A Claude Code plugin of utilities for living in Israel: Israel- and Hebrew-specific lookups, civic and consumer workflows (including cancelling Israeli subscriptions through netek.co.il), healthcare and emergency-readiness skills.
 
 <!-- SKILLS:START -->
 ## Skills
@@ -12,6 +12,16 @@ A Claude Code plugin that collects agent skills for Israel and Hebrew-specific w
 | **`jerusalem-municipality-report`** | File a "106" public-contact report with the Jerusalem Municipality (עיריית ירושלים, pniya la-106) |
 | **`kol-zchut-lookup`** | Use when the user asks a question about Israeli citizen / consumer / employment / tenant / social rights or entitlements — anything of the form "what are my rights when...", "what does Israeli employment law say about...", "am I entitled to...", "what's the law on [notice period / severance / rent increases / health basket / disability benefits / maternity leave / unemployment / reserves duty / etc.]" |
 | **`do-not-call-registry`** | Register an Israeli mobile or landline number on the national Do Not Call registry ("אל תתקשר אלי", dnc.fta.gov.il) to stop telemarketing calls, or remove or check a registration. Walks through the gov.il form; the user enters the SMS code |
+
+### Consumer & Utilities
+
+| Skill | What it does |
+|---|---|
+| **`netek-browser-fallback`** | Fill in the Netek cancellation form directly in Chrome instead of calling the API — the fallback for when the unofficial API changes, starts erroring, or an endpoint disappears |
+| **`netek-disconnect`** | Send a service cancellation (ניתוק) request to an Israeli provider — cellular, internet, landline, TV, water bar, newspaper or credit card — via netek.co.il |
+| **`netek-profile`** | Create, read or update the stored personal details used to fill Netek cancellation forms — name, Israeli ID, address, phone, email, card last-4 — including pulling them from a 1Password vault instead of a plaintext file |
+| **`netek-providers`** | Look up which Israeli providers Netek can send cancellations to, which services each one covers, and resolve Hebrew city/street names to the codes and postcodes the form needs |
+| **`netek-status`** | Check what happened to a Netek cancellation request using the guid returned when it was submitted, and explain the activation-email step that gates it |
 
 ### Healthcare
 
@@ -62,6 +72,14 @@ A Claude Code plugin that collects agent skills for Israel and Hebrew-specific w
 
 <!-- SKILLS:END -->
 
+## Netek cancellations (`/netek`)
+
+The `netek-*` skills and the `/netek` command cancel Israeli service subscriptions (ניתוק) — mobile, internet, landline, TV, water bars, newspapers, credit cards — through [netek.co.il](https://www.netek.co.il/). Code, data and docs live under [`netek/`](netek/): `netek/scripts/netek.py` (CLI: lookup, validate, build, submit), `netek/scripts/refresh_providers.py`, `netek/data/providers.json` (catalogue snapshot), `netek/schema/`, `netek/examples/`.
+
+> **Unofficial.** Not affiliated with Netek. It calls Netek's private, undocumented backend, reverse-engineered from the site's JavaScript; it can change without notice. Everything known about it, and how to re-derive it, is in [`netek/docs/api-map.md`](netek/docs/api-map.md); design rationale in [`netek/docs/design-notes.md`](netek/docs/design-notes.md). When the API breaks, `netek-browser-fallback` fills the same form in Chrome. Nothing reaches the provider until the account holder clicks Netek's activation email.
+
+Personal details (profiles, request records) live in `~/.claude-plugins/netek/`, never in this repo — see [`netek/references/user-data-layout.md`](netek/references/user-data-layout.md). That path is unchanged from the standalone plugin, so existing profiles keep working.
+
 ## Installation
 
 ```bash
@@ -69,8 +87,12 @@ claude plugins marketplace add danielrosehill/Claude-Code-Plugins
 claude plugins install israel-agent-skills@danielrosehill
 ```
 
+## History
+
+- **2026-12-06:** folded in the standalone `netek-disconnect` plugin ([danielrosehill/netek-disconnect-plugin](https://github.com/danielrosehill/netek-disconnect-plugin) at `4b725689883afe9e1bae61254665f1dee9db97ea`, v0.2.1). Its five `netek-*` skills and `/netek` command moved in unchanged except for paths; its scripts, data, docs, schema, examples and references moved to `netek/`. Its README, LICENSE, plugin.json and .gitignore are kept under [`earlier/netek-disconnect-plugin/`](earlier/netek-disconnect-plugin/) (manifest: `earlier/.manifest`).
+- **2026-10-25:** `israel-post-appointment` moved to the [israel-post](https://github.com/danielrosehill/Israel-Post-Plugin) plugin.
+
 ## License
 
 MIT
 
-> `israel-post-appointment` moved to the [israel-post](https://github.com/danielrosehill/Israel-Post-Plugin) plugin on 2026-10-25.
