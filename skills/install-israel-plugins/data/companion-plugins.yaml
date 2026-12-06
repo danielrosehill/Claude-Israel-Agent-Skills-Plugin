@@ -13,10 +13,7 @@ plugins:
     displayName: Israel Post
     category: Government & Post
     blurb: Book, check and cancel Israel Post (דואר ישראל) branch appointments; track parcels, pickup branch, customs and days left.
-  - name: netek-disconnect
-    displayName: Netek Disconnect
-    category: Government & Post
-    blurb: Cancel Israeli service subscriptions (ניתוק) via netek.co.il - mobile, internet, TV, water, newspapers, credit cards.
+  # netek-disconnect was folded into this plugin on 2026-12-06 (skills/netek-*); not a companion any more.
 
   # ---- Shopping ----
   - name: israel-shopping
